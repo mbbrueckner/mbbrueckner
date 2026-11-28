@@ -9,6 +9,7 @@ I'm finishing my B.Sc. in Computer Science at **Friedrich Schiller University Je
 
 **Personal Projects:**
 - 🧠 **[axon](https://github.com/mbbrueckner/axon.git)** — A neural network library from scratch in C++
+- 👾 **[orbi](https://github.com/mbbrueckner/orbi.git)** — A pixel-art virtual pet for your desk on an ESP32
 - 🚂 **[deutsche-bahn](https://github.com/mbbrueckner/deutsche-bahn.git)** — A Python library wrapping open DB APIs [![PyPI](https://img.shields.io/pypi/v/deutsche-bahn-py?style=flat&logo=pypi&logoColor=white&color=3670A0)](https://pypi.org/project/deutsche-bahn-py/)
 - 🚲 **[aeolus](https://github.com/mbbrueckner/aeolus.git)** — A tool to analyze GPS routes against weather forecasts.
 
